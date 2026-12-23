@@ -38,7 +38,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
   <!--JSONLD-->
+
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-52PMBRNL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </head>
+
 <body>
 
   <a href="#tours" class="skip-link" data-i18n="skip">Saltar al contenido</a>
@@ -341,6 +349,18 @@
         </form>
       </div>
     </section>
+
+    <script>
+      document.querySelector(".btn-whatsapp").addEventListener("click", () => {
+    if (typeof gtag === "function") {
+      gtag("event", "clic_whatsapp", {
+        event_category: "contacto",
+        event_label: "boton_whatsapp",
+        transport_type: "beacon"
+      });
+      }
+    });
+    </script>
 
   </main>
 
